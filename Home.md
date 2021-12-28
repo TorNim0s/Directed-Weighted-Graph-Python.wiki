@@ -15,5 +15,4 @@ It is based on our task 2 which was written in Java, but this time it's in Pytho
 
 #
 We were asked to do a comparison between the running time of the algorithms in Java and Python.
-
-We ran the tests on operating system Windows 10, Intel 8th gen CPU and 16GB RAM.
+![Run Time comparison]()
