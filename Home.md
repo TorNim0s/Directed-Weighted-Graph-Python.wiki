@@ -3,7 +3,7 @@ Crteated by: Ilan Sirisky, Eldad Tsemach & Nir meir.
 
 It is based on our task 2 which was written in Java, but this time it's in Python.
 
-### Here we implemented a list of algorithms for a directed weighted graph:
+#### Here we implemented a list of algorithms for a directed weighted graph:
 1. Checking if a DW graph is strongly connected by using the DFS algorithm.
 
 2. Finding the shortest path between source and destination nodes by using Dijkstra algorithm.
