@@ -13,6 +13,9 @@ It is based on our task 2 which was written in Java, but this time it's in Pytho
         similar to the Traveling Salesman Problem but without the limitation of visiting each node only once.
 5. Saving and loading a graph to and from a .json file which contains an array of Edges and Nodes.
 
-#
+# 
 We were asked to do a comparison between the running time of the algorithms in Java and Python.
-![Run Time comparison]()
+
+[Run Time Comparsion](https://github.com/TorNim0s/Directed-Weighted-Graph-Python/wiki/Run-Time-Comparison)
+
+[Plot Graphs](https://github.com/TorNim0s/Directed-Weighted-Graph-Python/wiki/Matplotlib-Graphs)
